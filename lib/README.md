@@ -1,6 +1,6 @@
 # lib
 
-the internal modules of datashell, each one is a folder in `node_modules/` with its own README
+the internal modules of datashell, each one is a folder in `node_modules/` with its own README. the words they use are in [doc/vault/GLOSSARY.md](../doc/vault/GLOSSARY.md)
 
 **the vault**
 - [vault-base](node_modules/vault-base/README.md) the vault, one autobase with 2 views, the bee (automap) and the audit log (auditcore)

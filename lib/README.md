@@ -36,6 +36,7 @@ the internal modules of datashell, each one is a folder in `node_modules/` with 
 - [debug-protocol](node_modules/debug-protocol/README.md) a parent page drives the ui of a datashell page in an iframe over postMessage
 - [iframe-runtime](node_modules/iframe-runtime/iframe-runtime.js) runs code in an iframe, controlled or sandboxed (no README yet)
 - [virtual-device](node_modules/virtual-device/virtual-device.js) makes local iframe devices and links them (no README yet)
+- [debug-script](node_modules/debug-script/README.md) the api a debug script gets, it runs in a worker and the page ends it with terminate()
 
 **tools**
 - [relay](node_modules/relay/README.md) the dht relay a browser uses to reach the p2p network

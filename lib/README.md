@@ -33,4 +33,8 @@ the internal modules of datashell, each one is a folder in `node_modules/` with 
 - [webrtc-bridge](node_modules/webrtc-bridge/README.md) webrtc for the vault worker, a tab makes the real connection and the worker drives it
 
 **tools**
+- [relay](node_modules/relay/README.md) the dht relay a browser uses to reach the p2p network
+- [dat-localhost](node_modules/dat-localhost/README.md) moves a page opened on a local ip to `dat.localhost`, so it gets its own browser storage
+- [sleep-watch](node_modules/sleep-watch/README.md) tells a bot when the machine went to sleep, and on linux right before it does
+- [local-storage-shim](node_modules/local-storage-shim/README.md) a small `localStorage` for the cli, kept in a json file
 - [performance-monitor](node_modules/performance-monitor/README.md) how busy a page is, its memory and storage, sampled every few seconds

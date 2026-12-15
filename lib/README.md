@@ -18,5 +18,14 @@ the internal modules of datashell, each one is a folder in `node_modules/` with 
 - [datastructure-manager](node_modules/datastructure-manager/README.md) the hypercore structures an app asks for, the identity needs it to open them
 - [crypto-helpers](node_modules/crypto-helpers/README.md) small crypto functions the others share
 
+**the next vault base** (the vault above moves onto these once they work)
+- [hypercore-archive](node_modules/hypercore-archive/README.md) a drop in for hypercore that keeps every path of a core and signs from outside
+- [hyper-signer](node_modules/hyper-signer/README.md) signs for hypercore-archive cores from outside, the secret keys stay inside it
+- [archive-store](node_modules/archive-store/README.md) a corestore that only makes hypercore-archive cores and leaves every key to a signer
+- [autocore](node_modules/autocore/README.md) many writers, one structure, with the consensus passed in (only its first system core is built)
+- [autoauto](node_modules/autoauto/README.md) a structure whose members are people, not devices (proposal)
+- [ownbase](node_modules/ownbase/README.md) the identity of one person on autocore, with the masterfeed (proposal)
+- [orgbase](node_modules/orgbase/README.md) a structure many people write to, on autoauto (proposal)
+
 **tools**
 - [performance-monitor](node_modules/performance-monitor/README.md) how busy a page is, its memory and storage, sampled every few seconds

@@ -27,5 +27,10 @@ the internal modules of datashell, each one is a folder in `node_modules/` with 
 - [ownbase](node_modules/ownbase/README.md) the identity of one person on autocore, with the masterfeed (proposal)
 - [orgbase](node_modules/orgbase/README.md) a structure many people write to, on autoauto (proposal)
 
+**the browser side** (the worker the daemon talks to, `lib/vault-worker.js`, is still in p2p-news-app, it comes with our `datashell.js`)
+- [daemon](node_modules/daemon/README.md) the datashell daemon in the browser, the vault runs in a worker and every tab talks to it
+- [message](node_modules/message/README.md) makes our messages, `{ head, refs, type, data, meta }`
+- [webrtc-bridge](node_modules/webrtc-bridge/README.md) webrtc for the vault worker, a tab makes the real connection and the worker drives it
+
 **tools**
 - [performance-monitor](node_modules/performance-monitor/README.md) how busy a page is, its memory and storage, sampled every few seconds

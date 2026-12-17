@@ -102,7 +102,7 @@ A device's own hypercore that an autobase reads from, signed only by that device
 
 ### [Indexer](https://github.com/af44n/p2p-news-app/blob/27ee1ac0b73fec175095197a4b3268a555256b4a/docs/autobase-model.md#3-a-second-device)
 
-A writer whose writes decide what is final and who signs the view and system cores. A core needs `Math.min(n, (n >> 1) + 1)` of the n indexers to sign (autobase `lib/store.js`), so 2 indexers need both.
+A writer whose writes decide what is final and who signs the view and system cores. A core needs `Math.min(n, (n >> 1) + 1)` of the n indexers to sign (autobase `lib/store.js`), so 2 indexers need both. In an orgbase the indexers are like the maintainers of a github repo, the people who can merge. In an ownbase they are the persons own devices. The word may change later.
 
 ### [Ack](https://github.com/af44n/p2p-news-app/blob/27ee1ac0b73fec175095197a4b3268a555256b4a/docs/autobase-model.md#2-appending)
 
@@ -157,6 +157,14 @@ A note in a writer's node that gives a just added writer its weight. Until the n
 The writer's own clock, never earlier than the newest time it has seen. Only more than 2 hours in the future is held back (`MAX_FORWARD_TIME_DRIFT`), until the clocks catch up.
 
 ## The next vault base
+
+### [Branch](../../lib/node_modules/hypercore-archive/README.md)
+
+One line of blocks in a hypercore-archive. Every branch starts from the empty core and only grows. A truncate starts a new branch and the old one is kept, so `truncate(2)` on a core with 3 blocks gives fork 1 length 2 next to the old fork 0 length 3. `core.branch` is the branch the core is on now, `core.ls()` lists all of them. It was called path. All the branches of one core together are its tree.
+
+### Merkle tree (MMR)
+
+What every hypercore, and every branch of a hypercore-archive, has for its proofs. It is a merkle mountain range that grows on append. Its root hash at a length is what the writer signs, so a block is proven by the hashes from it up to that root. Merkle tree means the proofs, tree alone means all the branches of a core.
 
 ### Recovery phrase
 

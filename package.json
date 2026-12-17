@@ -45,6 +45,8 @@
     "hyperblobs": "^2.13.0",
     "hypercore": "11.40.3",
     "hypercore-crypto": "^3.6.1",
+    "hyperdb": "^7.0.0",
+    "hyperdht-cache": "^1.0.1",
     "hyperdrive": "^13.3.4",
     "hyperswarm": "^4.8.4",
     "protomux": "^3.13.0",

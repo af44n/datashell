@@ -33,7 +33,7 @@ the internal modules of datashell, each one is a folder in `node_modules/` with 
 - [webrtc-bridge](node_modules/webrtc-bridge/README.md) webrtc for the vault worker, a tab makes the real connection and the worker drives it
 
 **debugging**
-- [debug-protocol](node_modules/debug-protocol/README.md) a parent page drives the ui of a datashell page in an iframe over postMessage
+- [debug-protocol](node_modules/debug-protocol/README.md) a parent page runs debug scripts in a datashell page in an iframe and ends them, run and end over postMessage
 - [iframe-runtime](node_modules/iframe-runtime/iframe-runtime.js) runs code in an iframe, controlled or sandboxed (no README yet)
 - [virtual-device](node_modules/virtual-device/virtual-device.js) makes local iframe devices and links them (no README yet)
 - [debug-script](node_modules/debug-script/README.md) the api a debug script gets, it runs in a worker and the page ends it with terminate()
